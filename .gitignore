@@ -7,3 +7,4 @@ venv/
 .env
 node_modules/
 pdf2md/web/dist/
+*.db
