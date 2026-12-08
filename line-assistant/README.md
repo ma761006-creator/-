@@ -65,6 +65,7 @@ LINE App ──► LINE 平台 ──POST /callback──► FastAPI (app.py)
 ### 4. 啟動
 
 ```bash
+cd line-assistant
 pip install -r requirements.txt
 uvicorn line_assistant.app:create_app --factory --host 0.0.0.0 --port 8000
 ```
@@ -93,7 +94,9 @@ uvicorn line_assistant.app:create_app --factory --host 0.0.0.0 --port 8000
 ## 測試
 
 ```bash
-python -m pytest tests/test_line_assistant.py
+cd line-assistant
+pip install -r ../requirements-dev.txt
+python -m pytest
 ```
 
 測試用假的 LINE 與 Claude client，不會打外部 API。

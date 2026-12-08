@@ -1,10 +1,17 @@
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
 venv/
 *.egg-info/
+
+# 機密與本機資料
 .env
-node_modules/
-pdf2md/web/dist/
 *.db
+
+# Node
+node_modules/
+
+# 建置產物
+dist/
